@@ -2,6 +2,7 @@ import CustomDatePicker from "@/components/Reusable/Form/CustomDatePicker";
 import CustomInput from "@/components/Reusable/Form/CustomInput";
 import FileUploader from "@/components/Reusable/Form/FileUploader";
 
+// blog section
 const BlogForm = ({ attachment }) => {
   return (
     <>
